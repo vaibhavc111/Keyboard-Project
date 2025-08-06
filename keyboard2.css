@@ -1,0 +1,129 @@
+.keyboard{
+    size: 20px;
+    font-weight:00px;
+    color:black;
+    font-size:20px;
+    background-color: rgba(255, 0, 43, 0);
+    height:650px;
+    width: 650px; 
+    position: relative;
+    top: 350px; 
+
+    
+
+}
+.FAR{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 900px;
+    width: 100%;
+    background-image: url(IMAGE.webp);
+    background-repeat: no-repeat;
+    /* object-fit: cover; */
+    background-size: cover;
+    
+
+}
+.buttons{
+    width: 50PX;
+    height: 45PX ;
+    font-weight: 700;
+    background-color: lightblue;
+}
+.LLM{
+
+    height: 50px;
+    width: 45px;
+font-weight: 700;
+background-color: lightblue;
+}
+.LHM{
+height: 50px;
+width: 45PX;
+font-weight: 700;
+
+}
+
+.LPM{
+
+height: 50PX;
+width: 45PX;
+font-weight: 700;
+}
+.LRM{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 50PX;
+    width: 300PX;
+}
+.MAIN0{
+    
+    padding-top: 10px;
+    gap: 10PX;
+    justify-content: center;
+    align-items: flex;
+    display: flex;
+    
+
+
+}
+.MAIN{ padding-top: 10px;
+    gap: 10px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 900;
+    
+}
+
+.MAIN2{
+padding-top: 10px;
+gap: 10px;
+      display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+.MAIN3{
+padding-top: 10px; 
+gap: 10px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+.MAIN4{
+    padding-top: 10px;
+    gap: 10px;
+  display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.LTM{
+    height: 50px;
+    width: 100px;
+    
+    font-weight: 700;
+
+
+}
+#input{
+    color: white;
+    overflow: hidden;
+    position: absolute;
+    top: 20%;
+}
+.LM{
+    height:50PX;
+    width: 60px;
+    font-weight: 700;
+    
+}
+.LRM{
+    font-weight: 700;
+
+}
